@@ -6,8 +6,10 @@
 
 For å kjøre lokalt trenger du [node](https://www.nodejs.org/).
 
-    npm install
+    npm ci
     npm start
+
+Bruk `npm ci`, ikke `npm install`, slik at de oppdaterte versjonene i `package-lock.json` beholdes.
 
 Om alt har gått bra besøker du http://localhost:8000 i nettleseren og kan se bloggen.
 
